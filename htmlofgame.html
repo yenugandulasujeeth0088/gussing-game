@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number!</title>
+    <link rel="stylesheet" href="ccsofgame.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Guess The Number! 🧐</h1>
+        <p>I'm thinking of a number between **1 and 100**. Can you guess it?</p>
+        
+        <div id="message" class="message">Start guessing...</div>
+        
+        <input type="number" id="userGuess" placeholder="Enter your guess (1-100)" min="1" max="100">
+        
+        <button id="checkButton">Guess</button>
+        
+        <div class="result-container">
+            <p>Guesses remaining: <span id="guessesLeft">10</span></p>
+            <p>Previous guesses: <span id="previousGuesses">None</span></p>
+        </div>
+
+        <button id="newGameButton" class="hidden">Start New Game</button>
+    </div>
+
+    <script src="scriptofgame.js"></script>
+</body>
+</html>
